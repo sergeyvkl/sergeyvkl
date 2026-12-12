@@ -24,10 +24,10 @@
 
 #### Стек
 
-**Мобильная разработка:** Flutter / Dart, React Native, Swift, Objective-C, Kotlin · BLoC, Riverpod
-**Бэкенд:** Go (Gin, Echo, Chi), Python (FastAPI, Django, aiogram) · PostgreSQL, Redis · REST, gRPC, WebSocket
-**ИИ:** OpenAI API и другие LLM, RAG, поиск BM25 и эмбеддинги, Whisper
-**Инфраструктура:** Docker, Linux/VPS, HTTPS, GitHub Actions, бэкапы
+- **Мобильная разработка:** Flutter / Dart, React Native, Swift, Objective-C, Kotlin · BLoC, Riverpod
+- **Бэкенд:** Go (Gin, Echo, Chi), Python (FastAPI, Django, aiogram) · PostgreSQL, Redis · REST, gRPC, WebSocket
+- **ИИ:** OpenAI API и другие LLM, RAG, поиск BM25 и эмбеддинги, Whisper
+- **Инфраструктура:** Docker, Linux/VPS, HTTPS, GitHub Actions, бэкапы
 
 ---
 
