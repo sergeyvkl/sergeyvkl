@@ -13,7 +13,7 @@
 
 | Проект | Что это | Стек | Ссылки |
 |---|---|---|---|
-| **Грейнрус** | Приложение магазина для пивоваров под iOS и Android: каталог, корзина, оплата, база рецептов. Веду с 2021 года | Flutter, Go | [кейс](https://sergkl.ru/ru/work/grainrus/?from=github) · [код](https://github.com/sergeyvkl/grainrus_for_beer_production) |
+| **Грейнрус** | Приложение магазина для пивоваров под iOS и Android: каталог, корзина, оплата, база рецептов. Веду с 2021 года | Flutter, JSON API к 1С-Битрикс | [кейс](https://sergkl.ru/ru/work/grainrus/?from=github) · [код](https://github.com/sergeyvkl/grainrus_for_beer_production) |
 | **ГурмеБот** | Telegram-бот для кафе и ресторанов: меню, заказ, бронь столика, история заказов | Go | [кейс](https://sergkl.ru/ru/work/cafe-bot/?from=github) · [бот](https://t.me/SoupSipBot) · [код](https://github.com/sergeyvkl/Gourmet_Telegram_Bot) |
 | **ИИ-бот заявок** | Отвечает клиентам по базе знаний и передаёт заявки менеджеру | Python, aiogram, OpenAI API, BM25 | [кейс](https://sergkl.ru/ru/work/ai-lead-bot/?from=github) |
 | **Малевич в чате** | Telegram-бот рисует картинку по текстовому описанию | Go, нейросеть для изображений | [кейс](https://sergkl.ru/ru/work/ai-image-bot/?from=github) · [бот](https://t.me/PromptPicsBot) · [код](https://github.com/sergeyvkl/Image_by_text-with-AI) |
